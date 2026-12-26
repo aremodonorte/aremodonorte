@@ -1,0 +1,62 @@
+[
+  {
+    "nome": "Real Clube Fluvial Portuense",
+    "fundacao": 1876,
+    "link": "https://fluvial.pt/",
+    "logo": "img/clubes/CFP_logo.jpg"
+  },
+  {
+    "nome": "Sport Club do Porto",
+    "fundacao": 1904,
+    "link": "https://sportclubdoporto.com/",
+    "logo": "img/clubes/SCP_logo.png"
+  },
+  {
+    "nome": "Clube Fluvial Vilacondense",
+    "fundacao": 1906,
+    "link": "https://clubefluvialvilacondense.pt/",
+    "logo": "img/clubes/CFV_logo.png"
+  },
+  {
+    "nome": "Clube Naval Infante D. Henrique",
+    "fundacao": 1925,
+    "link": "https://www.cninfante.pt/",
+    "logo": "img/clubes/CNIDH_logo.jpg"
+  },
+  {
+    "nome": "Sporting Club Caminhense",
+    "fundacao": 1926,
+    "link": "https://sportingclubcaminhense.wordpress.com/",
+    "logo": "img/clubes/SCC_logo.jpg"
+  },
+  {
+    "nome": "Centro Desportivo Universitário do Porto",
+    "fundacao": 1948,
+    "link": "https://cdup.up.pt/portfolio/remo/",
+    "logo": "img/clubes/CDUP_logo.png"
+  },
+  {
+    "nome": "Associação Desportiva e Cultural Juventude de Cerveira",
+    "fundacao": 1978,
+    "link": "https://www.facebook.com/Remo.Cerveira/",
+    "logo": "img/clubes/ADCJC_logo.jpg"
+  },
+  {
+    "nome": "Portus Cale ANDC",
+    "fundacao": 1992,
+    "link": "https://www.instagram.com/portus_cale_andc/",
+    "logo": "img/clubes/PC_logo.jpg"
+  },
+  {
+    "nome": "Viana Remadores do Lima",
+    "fundacao": 2012,
+    "link": "https://www.vianaremadoresdolima.pt/",
+    "logo": "img/clubes/VRL_logo.png"
+  },
+  {
+    "nome": "Clube de Remo de Gondomar",
+    "fundacao": 2025,
+    "link": "https://www.facebook.com/p/Remo-Gondomar-61584139214374/",
+    "logo": "img/clubes/RG_logo.jpg"
+  }
+]

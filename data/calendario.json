@@ -1,0 +1,102 @@
+{
+  "epoca": "2027",
+  "subtitulo": "Articulação das provas regionais com o Calendário Final de Regatas FPR 2027 e os Jogos Náuticos 2027 (14 a 17 de julho, em Viana do Castelo).",
+  "eventos": [
+    {
+      "mes": "Jan",
+      "eixo": "Absolutos",
+      "escaloes": "Fundo / Geral",
+      "evento": "Regata de Natal 2026",
+      "data": "9 jan",
+      "local": "Porto / Gaia. Prova de Absolutos organizada em conjunto com o Clube Fluvial Portuense (CFP)."
+    },
+    {
+      "mes": "Fev",
+      "eixo": "Remo Jovem",
+      "escaloes": "Remo Jovem",
+      "evento": "1.ª Regata / Encontro Regional Remo Jovem",
+      "data": "6 fev",
+      "local": "Marco de Canaveses. Prova de Remo Jovem organizada em conjunto com o Portus Cale."
+    },
+    {
+      "mes": "Mar",
+      "eixo": "Remo Jovem",
+      "escaloes": "Remo Jovem",
+      "evento": "2.ª Regata Regional Remo Jovem",
+      "data": "6 mar",
+      "local": "Viana do Castelo. Prova de Remo Jovem organizada em conjunto com o Viana Remadores do Lima."
+    },
+    {
+      "mes": "Abr",
+      "eixo": "Remo Jovem",
+      "escaloes": "Remo Jovem",
+      "evento": "3.ª Regata / Encontro Regional Remo Jovem",
+      "data": "3 abr",
+      "local": "Vila Nova de Cerveira. Prova de Remo Jovem organizada em conjunto com a ADCJ Cerveira."
+    },
+    {
+      "mes": "Abr",
+      "eixo": "Remo Jovem / Pista",
+      "escaloes": "Remo Jovem / Pista",
+      "evento": "Campeonato Regional de Velocidade (CRV) / Festival Regional",
+      "data": "17 abr",
+      "local": "Local a definir (ARN). Evento único que integra o CRV e o Festival Regional (calendário FPR prevê o Festival Regional a 24 abr)."
+    },
+    {
+      "mes": "Mai",
+      "eixo": "Remo de Mar",
+      "escaloes": "Sub-17 a Sén./Vet.",
+      "evento": "Apuramento Jogos Náuticos 2027 - 1.ª Etapa",
+      "data": "8-9 mai (alt. 22-23 mai)",
+      "local": "Caminha / Moledo. Janela livre de provas nacionais (TP 2 de Mar em S. Martinho fixada a 29 mai; RN 2.ª Jovem a 15 mai)."
+    },
+    {
+      "mes": "Jun",
+      "eixo": "Remo de Mar",
+      "escaloes": "Sub-17 a Sén./Vet.",
+      "evento": "Apuramento Jogos Náuticos 2027 - 2.ª Etapa",
+      "data": "12-13 jun (alt. 5-6 jun)",
+      "local": "Viana do Castelo. Encerra o apuramento ~1 mês antes dos Jogos Náuticos (14-17 jul), sem conflito com a TP de Mar."
+    },
+    {
+      "mes": "Set",
+      "eixo": "Remo Jovem",
+      "escaloes": "Remo Jovem",
+      "evento": "1.ª Regata de Apuramento Regional FPR - Interassociações",
+      "data": "25-26 set",
+      "local": "Local a definir (ARN). Corresponde ao 1.º Apuramento Regional previsto no calendário FPR (25-26 set, S4)."
+    },
+    {
+      "mes": "Out",
+      "eixo": "Remo Jovem",
+      "escaloes": "Remo Jovem",
+      "evento": "2.ª Regata de Apuramento Regional FPR - Interassociações",
+      "data": "16-17 out",
+      "local": "Local a definir (ARN). Corresponde ao 2.º Apuramento Regional previsto no calendário FPR (16-17 out, S3)."
+    },
+    {
+      "mes": "Out",
+      "eixo": "Fundo",
+      "escaloes": "Sub-17 a Sén./Vet.",
+      "evento": "Campeonato Regional de Fundo",
+      "data": "30 out",
+      "local": "Vila Nova de Cerveira. Prova organizada em conjunto com a ADCJ Cerveira."
+    },
+    {
+      "mes": "Nov",
+      "eixo": "Remo Jovem",
+      "escaloes": "Remo Jovem",
+      "evento": "Regata de Outono / Encerramento Remo Jovem (inc. 1.ªs Remadas)",
+      "data": "27 nov",
+      "local": "Local a definir (ARN). Janela totalmente livre após o CN Fundo (20-21 nov) e antes da Liga de Fundo III (12 dez)."
+    },
+    {
+      "mes": "Dez",
+      "eixo": "Absolutos",
+      "escaloes": "Fundo / Geral",
+      "evento": "Regata de Natal 2027",
+      "data": "11 dez",
+      "local": "Porto / Gaia. Prova de Absolutos organizada em conjunto com o CFP."
+    }
+  ]
+}
